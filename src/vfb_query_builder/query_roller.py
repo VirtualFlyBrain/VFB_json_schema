@@ -351,6 +351,7 @@ class QueryLibraryCore:
                                      "image_nrrd: COALESCE(([]+irw.nrrd)[0], ''), " \
                                      "image_thumbnail: COALESCE(([]+irw.thumbnail)[0], ''), " \
                                      "image_swc: COALESCE(([]+irw.swc)[0], ''), " \
+                                     "image_precomputed: COALESCE(([]+irw.precomputed)[0], ''), " \
                                      "image_obj: COALESCE(([]+irw.obj)[0], ''), " \
                                      "image_wlz: COALESCE(([]+irw.wlz)[0], ''), " \
                                      "index: coalesce(apoc.convert.toInteger(([]+irw.index)[0]), []) + [] }" \
@@ -429,6 +430,7 @@ class QueryLibraryCore:
              "image_nrrd: COALESCE(([]+pd.irw.nrrd)[0], ''), "
              "image_thumbnail: COALESCE(([]+pd.irw.thumbnail)[0], ''), "
              "image_swc: COALESCE(([]+pd.irw.swc)[0], ''), "
+             "image_precomputed: COALESCE(([]+pd.irw.precomputed)[0], ''), "
              "image_obj: COALESCE(([]+pd.irw.obj)[0], ''), "
              "image_wlz: COALESCE(([]+pd.irw.wlz)[0], ''), "
              "center: coalesce (pd.irw.center, []), "
@@ -448,6 +450,7 @@ class QueryLibraryCore:
              "image_nrrd: COALESCE(([]+irw.nrrd)[0], ''), "
              "image_thumbnail: COALESCE(([]+irw.thumbnail)[0], ''), "
              "image_swc: COALESCE(([]+irw.swc)[0], ''), "
+             "image_precomputed: COALESCE(([]+irw.precomputed)[0], ''), "
              "image_obj: COALESCE(([]+irw.obj)[0], ''), "
              "image_wlz: COALESCE(([]+irw.wlz)[0], ''), "
              "channel: %s } as template_channel" % roll_min_node_info("channel"),
