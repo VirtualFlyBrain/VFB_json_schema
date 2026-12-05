@@ -161,6 +161,9 @@
             "image_swc": {
               "type": "string"
             },
+            "image_precomputed": {
+              "type": "string"
+            },
             "image_obj": {
               "type": "string"
             },
@@ -278,6 +281,9 @@
           "type": "string"
         },
         "image_swc": {
+          "type": "string"
+        },
+        "image_precomputed": {
           "type": "string"
         },
         "image_obj": {
